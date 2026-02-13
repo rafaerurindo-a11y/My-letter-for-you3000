@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+        <title>Virtual Valentine's Day Card</title>
+
+        <!-- Style CSS -->
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <h1 class="valentine">Hi, please check out my Valentine's e-letter for you!</h1>
+        <div class="envelope-wrapper">
+            <div id="envelope" class="close">
+                <div class="front flap"></div>
+                <div class="front pocket"></div>
+                <div class="letter page page1 active">
+                    <p class="words line1">Happy Valentines Day!🌷,</p>
+                    <p class="words line2">I just wanted to say that knowing you has made my days a little brighter.😁</p> 
+                </div>
+                <div class="letter page page2">
+                    <p class="words line1">I'm really glad we met,</p>
+                    <p class="words line2">and I hope this is just the beginning of getting to know each other more.🌷🌷🌷</p>
+                    <p class="words line3"></p>
+                    <p class="words line4">❤️ Happy Valentine's Day ❤️</p>
+                </div>
+                <div class="page-nav">
+                    <button id="prev-page" class="nav-btn">← Previous</button>
+                    <span class="page-counter"><span id="current-page">1</span>/<span id="total-pages">2</span></span>
+                    <button id="next-page" class="nav-btn">Next →</button>
+                </div>
+                <div class="hearts">
+                    <div class="heart a1"></div>
+                    <div class="heart a2"></div>
+                    <div class="heart a3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="reset">
+            <button id="open">Open</button>
+            <button id="reset">Close</button>
+        </div>
+        
+        <div class="video-container">
+            <h2 class="video-header"> For You 💕</h2>
+            <video id="video-player" width="200" height="100" controls>
+                <source src="./resources/foryou.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <div class="video-container video-container-right">
+            <h2 class="video-header">🦊🦊 💌</h2>
+            <video id="video-player-2" width="200" height="100" controls>
+                <source src="./resources/foryouu.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <!-- Script JS -->
+        <script src="./js/script.js"></script>
+    </body>
+</html>
